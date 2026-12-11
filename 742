@@ -1,0 +1,10 @@
+with open('input.txt') as f:
+    date = f.read().strip()
+
+total = sum(int(ch) for ch in date)
+
+while total >= 10:
+    total = sum(int(ch) for ch in str(total))
+
+with open('output.txt', 'w') as f:
+    f.write(str(total))
