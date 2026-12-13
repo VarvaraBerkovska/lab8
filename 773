@@ -1,0 +1,12 @@
+from itertools import groupby
+
+s = input()
+result = ''
+
+for ch, grp in groupby(s):
+    n = len(list(grp))
+    if n > 1:
+        result += str(n)
+    result += ch
+
+print(result)
