@@ -1,0 +1,8 @@
+import os
+
+for _ in range(3):
+    name = input()
+    if os.path.isfile(name):
+        print(name, os.path.getsize(name), 'Bytes')
+    else:
+        raise TypeError('not file')
